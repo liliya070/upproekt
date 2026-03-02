@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Трекер расходов</string>
+    <string-array name="periods">
+        <item>День</item>
+        <item>Неделя</item>
+        <item>Месяц</item>
+    </string-array>
+</resources>
